@@ -2,7 +2,7 @@
 
 A responsive personal portfolio website built with HTML, CSS and JavaScript. It shows my background, education, technical skills, projects, certificates and contact details in one page.
 
-**Live site:** https://rash6906.github.io/portfolio/
+**Live site:** https://rash6906.github.io/Personal-Portfolio-Website/
 
 ## About
 
