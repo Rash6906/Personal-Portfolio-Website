@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rashmi P P | Android &amp; Web Developer</title>
+<meta name="description" content="Portfolio of Rashmi P P, a Computer Science student building Android apps and responsive websites.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progress"></div>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<canvas id="net" aria-hidden="true"></canvas>
+<div class="spot" id="spot" aria-hidden="true"></div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#home" class="logo grad">Rashmi P P</a>
+    <nav aria-label="Main">
+      <ul id="menu">
+        <li><a class="link" href="#home">Home</a></li>
+        <li><a class="link" href="#about">About Me</a></li>
+        <li><a class="link" href="#education">Education</a></li>
+        <li><a class="link" href="#skills">Technical Skills</a></li>
+        <li><a class="link" href="#projects">Projects</a></li>
+        <li><a class="link" href="#certifications">Certificates</a></li>
+        <li><a class="link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="actions">
+      <a class="resume-btn" href="https://drive.google.com/file/d/1Ium-zkBLB8nFro4tFwuWwILfSxaIXfwH/view?usp=sharing" target="_blank" rel="noopener">Resume</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- HOME -->
+<section id="home">
+  <div class="wrap hero">
+    <div class="hero-in">
+      <span class="badge">Open to internships</span>
+      <h2>Hi, I'm <span class="grad">Rashmi P P</span></h2>
+      <p class="role">Aspiring <b id="typed"></b></p>
+      <p class="sub">I'm a CSE student from Madurai. I like making Android apps and websites, and I'm looking for an internship where I can learn from a real team.</p>
+      <div class="btns">
+        <a class="btn primary" href="#projects">View my work</a>
+        <a class="btn" href="#contact">Contact me</a>
+        <a class="btn" href="https://drive.google.com/file/d/1Ium-zkBLB8nFro4tFwuWwILfSxaIXfwH/view?usp=sharing" target="_blank" rel="noopener">View resume</a>
+      </div>
+      <div class="socials">
+        <a href="https://github.com/Rash6906" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/p-p-rashmi" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:puttarashmi6906@gmail.com">Email</a>
+      </div>
+    </div>
+    <div class="orb" aria-hidden="true">
+      <div class="ring"></div>
+      <div class="core"><span class="grad">R</span></div>
+      <div class="orbit"><em>Java</em><em>Python</em><em>Django</em><em>JS</em></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="mq"><span>Java</span><span>Kotlin</span><span>Python</span><span>Django</span><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>SQL</span><span>Bootstrap</span><span>REST APIs</span><span>Git</span><span>GitHub</span></div></div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <h2 class="reveal">About <span class="grad">me</span></h2>
+    <p class="lead reveal">Who I am and what I've been working on.</p>
+    <div class="about">
+      <div class="reveal left">
+        <p>I'm a third-year B.E. Computer Science and Engineering student at SRM Madurai College for Engineering and Technology. I build websites and Android apps, mostly with Python, Java and JavaScript.</p>
+        <p>In the last year I did three internships covering web development, programming and space technology. Now I'm looking for a software engineering internship in web, mobile or full-stack development.</p>
+        <div class="facts">
+          <div class="glass fact reveal zoom"><strong class="grad" data-to="9.01" data-dec="2">9.01</strong><span>Current CGPA</span></div>
+          <div class="glass fact reveal zoom"><strong class="grad" data-to="3">3</strong><span>Internships completed</span></div>
+          <div class="glass fact reveal zoom"><strong class="grad" data-to="4" data-suf="+">4+</strong><span>Projects built</span></div>
+          <div class="glass fact reveal zoom"><strong class="grad" data-to="6">6</strong><span>Certifications</span></div>
+        </div>
+      </div>
+      <div class="glass exp reveal right">
+        <h3>Internship experience</h3>
+        <ul>
+          <li><b>Software Development Intern</b><small>Jun – Jul 2026</small>
+            <p>Built a web scraper, a Sudoku solver, a number-guessing game and a temperature converter.</p>
+            <a class="tag" href="https://drive.google.com/file/d/1y8BrkLFhYzijoTesh7RTT8RK8J6wXzOA/view?usp=sharing" target="_blank" rel="noopener">View certificate</a></li>
+          <li><b>Indian Space Lab Intern</b><small>Feb – Mar 2026</small>
+            <p>Designed rockets in OpenRocket and studied CanSat, CubeSat, drones and GIS.</p>
+            <a class="tag" href="https://drive.google.com/file/d/1pp5L9MBv7onbrJk5EZorsFG4WfnHtEYB/view?usp=sharing" target="_blank" rel="noopener">View certificate</a></li>
+          <li><b>Full Stack Developer Intern</b><small>Dec 2025 – Jan 2026</small>
+            <p>Built 5+ responsive pages and added Django backend logic with Git teamwork.</p>
+            <a class="tag" href="https://drive.google.com/file/d/10URNggQdeBKTMU3_gAdBQkJFoYeMqVzg/view?usp=sharing" target="_blank" rel="noopener">View certificate</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="wrap">
+    <h2 class="reveal">My <span class="grad">education</span></h2>
+    <p class="lead reveal">Where I've studied, newest first.</p>
+    <div class="edu">
+      <div class="glass edu-item reveal left"><div class="yr">2024 – 2028</div><div><h3>B.E. Computer Science and Engineering</h3><p>SRM Madurai College for Engineering and Technology, Sivagangai. Currently in Semester 6.</p></div><div class="score">9.01 CGPA</div></div>
+      <div class="glass edu-item reveal right"><div class="yr">2023 – 2024</div><div><h3>HSC, Computer Science</h3><p>Rose Matriculation Hr. Sec. School, Madurai</p></div><div class="score">90.67%</div></div>
+      <div class="glass edu-item reveal left"><div class="yr">2021 – 2022</div><div><h3>SSLC, State Board</h3><p>Rose Matriculation Hr. Sec. School, Madurai</p></div><div class="score">88.4%</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="wrap">
+    <h2 class="reveal">Technical <span class="grad">skills</span></h2>
+    <p class="lead reveal">Hover or tap a tile to see how I use each one.</p>
+    <h3 class="sub-h reveal">Languages and web</h3>
+    <div class="tiles">
+      <button class="tile reveal zoom" type="button" style="--c:#4B8BBE" aria-label="Python: Scripts, scraping, data work and Django apps"><span class="in2"><span class="face front"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/python/python-original.svg" alt="" loading="lazy"><em>Python</em></span><span class="face back">Scripts, scraping, data work and Django apps</span></span></button>
+      <button class="tile reveal zoom" type="button" style="--c:#F89820" aria-label="Java: Object-oriented programming and app logic"><span class="in2"><span class="face front"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/java/java-original.svg" alt="" loading="lazy"><em>Java</em></span><span class="face back">Object-oriented programming and app logic</span></span></button>
+      <button class="tile reveal zoom" type="button" style="--c:#F7DF1E" aria-label="JavaScript: DOM, events and client-side validation"><span class="in2"><span class="face front"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/javascript/javascript-original.svg" alt="" loading="lazy"><em>JavaScript</em></span><span class="face back">DOM, events and client-side validation</span></span></button>
+      <button class="tile reveal zoom" type="button" style="--c:#38BDF8" aria-label="SQL: CRUD, joins and query optimisation"><span class="in2"><span class="face front"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/mysql/mysql-original.svg" alt="" loading="lazy"><em>SQL</em></span><span class="face back">CRUD, joins and query optimisation</span></span></button>
+      <button class="tile reveal zoom" type="button" style="--c:#E34F26" aria-label="HTML5: Semantic, well-structured pages"><span class="in2"><span class="face front"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/html5/html5-original.svg" alt="" loading="lazy"><em>HTML5</em></span><span class="face back">Semantic, well-structured pages</span></span></button>
+      <button class="tile reveal zoom" type="button" style="--c:#2D9CDB" aria-label="CSS3: Grid, Flexbox and responsive layouts"><span class="in2"><span class="face front"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/css3/css3-original.svg" alt="" loading="lazy"><em>CSS3</em></span><span class="face back">Grid, Flexbox and responsive layouts</span></span></button>
+      <button class="tile reveal zoom" type="button" style="--c:#44B78B" aria-label="Django: Backend logic, templates and SQLite"><span class="in2"><span class="face front"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/django/django-plain.svg" alt="" loading="lazy"><em>Django</em></span><span class="face back">Backend logic, templates and SQLite</span></span></button>
+      <button class="tile reveal zoom" type="button" style="--c:#A78BFA" aria-label="Bootstrap: Fast, consistent responsive interfaces"><span class="in2"><span class="face front"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/bootstrap/bootstrap-original.svg" alt="" loading="lazy"><em>Bootstrap</em></span><span class="face back">Fast, consistent responsive interfaces</span></span></button>
+    </div>
+    <h3 class="sub-h reveal">Core concepts</h3>
+    <div class="concepts">
+      <div class="glass concept reveal zoom"><div class="cring"><i class="fa-solid fa-sitemap"></i></div><h3>Data Structures &amp; Algorithms</h3><p>Efficient solutions to coding problems</p></div>
+      <div class="glass concept reveal zoom"><div class="cring"><i class="fa-solid fa-cubes"></i></div><h3>Object-Oriented Programming</h3><p>Clean, reusable class design</p></div>
+      <div class="glass concept reveal zoom"><div class="cring"><i class="fa-solid fa-database"></i></div><h3>DBMS</h3><p>Structured data and queries</p></div>
+      <div class="glass concept reveal zoom"><div class="cring"><i class="fa-solid fa-plug"></i></div><h3>REST APIs</h3><p>Connecting apps and services</p></div>
+    </div>
+    <h3 class="sub-h reveal">Libraries and tools</h3>
+    <div class="orbs reveal">
+      <div class="orbi" style="--i:0"><i><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/pandas/pandas-original.svg" alt="" loading="lazy"></i><span>Pandas</span></div>
+      <div class="orbi" style="--i:1"><i><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/numpy/numpy-original.svg" alt="" loading="lazy"></i><span>NumPy</span></div>
+      <div class="orbi" style="--i:3"><i><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/git/git-original.svg" alt="" loading="lazy"></i><span>Git</span></div>
+      <div class="orbi" style="--i:4"><i><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/github/github-original.svg" alt="" loading="lazy"></i><span>GitHub</span></div>
+      <div class="orbi" style="--i:5"><i><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/vscode/vscode-original.svg" alt="" loading="lazy"></i><span>VS Code</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="wrap">
+    <h2 class="reveal">Featured <span class="grad">projects</span></h2>
+    <p class="lead reveal">Click a project to see more about it.</p>
+    <div class="showcase">
+      <div class="ptabs reveal left" role="tablist" aria-label="Projects">
+        <button class="ptab on" type="button" role="tab" data-i="0"><i class="fa-solid fa-seedling"></i><span>Virtual Plant Care Assistant<small>Web app</small></span></button>
+        <button class="ptab" type="button" role="tab" data-i="1"><i class="fa-solid fa-file-lines"></i><span>AutoQPaper<small>Desktop app</small></span></button>
+        <button class="ptab" type="button" role="tab" data-i="2"><i class="fa-solid fa-id-card"></i><span>AI Resume Builder<small>Web app</small></span></button>
+        <button class="ptab" type="button" role="tab" data-i="3"><i class="fa-solid fa-globe"></i><span>Professional Portfolio Website<small>Website</small></span></button>
+      </div>
+      <div class="glass ppanel reveal right" id="ppanel" aria-live="polite">
+        <div class="pvis"><div class="pring"></div><i class="pico fa-solid fa-seedling" id="pIcon"></i></div>
+        <div class="pbody"><small id="pType"></small><h3 id="pTitle"></h3><p id="pDesc"></p><ul id="pList"></ul><div class="chips" id="pChips"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certifications">
+  <div class="wrap">
+    <h2 class="reveal">My <span class="grad">certificates</span></h2>
+    <p class="lead reveal">Click a side card to bring it forward, then click the middle card to open the certificate.</p>
+    <div class="cflow reveal zoom" id="cflow" tabindex="0" aria-label="Certificates carousel">
+      <div class="cstage" id="cstage">
+      <a class="glass ccard" href="https://drive.google.com/file/d/1MwbRw0s7sEsJs68ECuMWfwKmU2rMaWyD/view?usp=drive_link" target="_blank" rel="noopener"><i class="seal fa-solid fa-award" aria-hidden="true"></i><small>Certificate</small><h3>DSA Coding Competition</h3><span class="by">Knowvy Perks and Events</span><u>View certificate</u></a>
+      <a class="glass ccard" href="https://drive.google.com/file/d/1mzzjsB4m8oBMlmB9EhiVk_7TbgjXT8I_/view?usp=sharing" target="_blank" rel="noopener"><i class="seal fa-solid fa-award" aria-hidden="true"></i><small>Certificate</small><h3>Coding Quiz Certification</h3><span class="by">Engiverse</span><u>View certificate</u></a>
+      <a class="glass ccard" href="https://drive.google.com/file/d/1UACoyAiNXNA3urb6mbsfQYtuuTEmDF2X/view?usp=sharing" target="_blank" rel="noopener"><i class="seal fa-solid fa-award" aria-hidden="true"></i><small>Certificate</small><h3>Web Development with ChatGPT</h3><span class="by">Simplilearn</span><u>View certificate</u></a>
+      <a class="glass ccard" href="https://drive.google.com/file/d/1oK6abCaOEgpaDOhzpe-JOapxl3fX3aE9/view?usp=sharing" target="_blank" rel="noopener"><i class="seal fa-solid fa-award" aria-hidden="true"></i><small>Certificate</small><h3>Data Science and Analytics</h3><span class="by">HP LIFE</span><u>View certificate</u></a>
+      <a class="glass ccard" href="https://drive.google.com/file/d/1WQMWtYSpyrrqwWEqDZPvq_DqLBj9TZ80/view?usp=sharing" target="_blank" rel="noopener"><i class="seal fa-solid fa-award" aria-hidden="true"></i><small>Certificate</small><h3>Agentblazer Champion: GenAI Skill Catalyst</h3><span class="by">Smartbridge Educational Services</span><u>View certificate</u></a>
+      <a class="glass ccard" href="https://drive.google.com/file/d/1MoH4hyudkNcFpeCkBO87vEEnRTxfeXmO/view?usp=sharing" target="_blank" rel="noopener"><i class="seal fa-solid fa-award" aria-hidden="true"></i><small>Certificate</small><h3>AI Challenge: Build, Launch &amp; Monetize with Vibe Coding</h3><span class="by">CodeWithChat</span><u>View certificate</u></a>
+      </div>
+      <button class="cf-btn cf-prev" type="button" aria-label="Previous certificate">‹</button>
+      <button class="cf-btn cf-next" type="button" aria-label="Next certificate">›</button>
+    </div>
+    <div class="dots" id="dots"></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <h2 class="reveal">Get in <span class="grad">touch</span></h2>
+    <p class="lead reveal">Have an internship, project or idea? Send me a message.</p>
+    <div class="contact">
+      <div class="reveal left">
+        <p style="color:#C9CBE6">I'm based in Madurai, Tamil Nadu. Email is the best way to reach me.</p>
+        <ul class="links reveal">
+          <li><a class="glass" href="mailto:puttarashmi6906@gmail.com"><small>Email</small>puttarashmi6906@gmail.com</a></li>
+          <li><a class="glass" href="https://github.com/Rash6906" target="_blank" rel="noopener"><small>GitHub</small>github.com/Rash6906</a></li>
+          <li><a class="glass" href="https://linkedin.com/in/p-p-rashmi" target="_blank" rel="noopener"><small>LinkedIn</small>linkedin.com/in/p-p-rashmi</a></li>
+        </ul>
+      </div>
+      <form class="glass reveal right" id="form" novalidate>
+        <label>Your name<input id="name" autocomplete="name"><span class="err" id="e-name"></span></label>
+        <label>Your email<input id="email" type="email" autocomplete="email"><span class="err" id="e-email"></span></label>
+        <label>Message<textarea id="msg"></textarea><span class="err" id="e-msg"></span></label>
+        <button class="btn primary" type="submit">Send message</button>
+        <p id="status" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="yr"></span> Rashmi P P</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
